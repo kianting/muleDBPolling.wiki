@@ -4,4 +4,4 @@
 
 You need to have preinstalled SQL server. Create a database with the name of "MuleDemoDb".
 
-![](https://drive.google.com/file/d/0B7qvDNh49qlxZjJlWmhxZl9VTUE/view)
+![](https://github.com/kianting/muleDBPolling/blob/master/img/MuleDBPollingDemoDB.JPG)
